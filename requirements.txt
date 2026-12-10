@@ -1,0 +1,9 @@
+# Runtime (the image processing itself is C++/OpenMP - see build_windows.bat / Makefile)
+numpy>=1.24
+pillow>=9.0
+matplotlib>=3.6
+psutil>=5.9          # Performance Monitor (CPU / memory). Optional: shown as "Unavailable" without it.
+tkinterdnd2>=0.4     # Drag-and-drop of image files. Optional: Open image... always works.
+
+# Tests
+pytest>=7.0

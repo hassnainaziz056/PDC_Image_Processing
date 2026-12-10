@@ -1,0 +1,455 @@
+{
+ "kind": "scheduling",
+ "config": {
+  "algorithm": "Canny Edge Detection",
+  "params": {
+   "ksize": 5,
+   "sigma": 1.4,
+   "low_thresh": 40.0,
+   "high_thresh": 100.0
+  },
+  "threads": 12,
+  "schedules": [
+   "static",
+   "dynamic",
+   "guided"
+  ],
+  "chunks": [
+   0,
+   1,
+   8,
+   64
+  ],
+  "reps": 3,
+  "warmup": 1,
+  "size": 2000
+ },
+ "system": {
+  "os": "Windows 11 Professional (build 10.0.26200)",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "architecture": "AMD64",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1345U",
+  "logical_processors": 12,
+  "physical_cores": 10,
+  "cpu_max_mhz": 1600,
+  "ram_total_gb": 31.7,
+  "python": "3.14.6",
+  "hostname_hidden": true,
+  "numpy": "2.5.1",
+  "engine_version": "imgproc 2.0 (OpenMP enabled)",
+  "compiler": "GCC 16.2.0",
+  "openmp": true,
+  "openmp_version": "5.2",
+  "omp_max_threads": 12,
+  "omp_num_procs": 12
+ },
+ "created": "2026-11-24 12:37:30",
+ "finished": "2026-11-24 12:37:31",
+ "cancelled": false,
+ "measurements": [
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "sequential",
+   "threads": 0,
+   "schedule": null,
+   "chunk": null,
+   "warmup": 1,
+   "times": [
+    0.0920601999387145,
+    0.09598860051482916,
+    0.09438899997621775
+   ],
+   "serial_times": [
+    0.001590999774634838,
+    0.0015853000804781914,
+    0.0017283996567130089
+   ],
+   "correct": null,
+   "max_diff": null
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "static",
+   "chunk": 0,
+   "warmup": 1,
+   "times": [
+    0.02019049972295761,
+    0.023844200186431408,
+    0.025528399273753166
+   ],
+   "serial_times": [
+    0.0015361001715064049,
+    0.0015447000041604042,
+    0.0017405999824404716
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "static",
+   "chunk": 1,
+   "warmup": 1,
+   "times": [
+    0.019552799873054028,
+    0.02604210004210472,
+    0.020066999830305576
+   ],
+   "serial_times": [
+    0.0014760997146368027,
+    0.0016863001510500908,
+    0.0019923001527786255
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "static",
+   "chunk": 8,
+   "warmup": 1,
+   "times": [
+    0.018946600146591663,
+    0.022036499343812466,
+    0.020686299540102482
+   ],
+   "serial_times": [
+    0.001920800656080246,
+    0.0023830002173781395,
+    0.002123400568962097
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "static",
+   "chunk": 64,
+   "warmup": 1,
+   "times": [
+    0.02238900028169155,
+    0.025133599527180195,
+    0.022212299518287182
+   ],
+   "serial_times": [
+    0.002326199784874916,
+    0.0015004007145762444,
+    0.0016291998326778412
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "dynamic",
+   "chunk": 0,
+   "warmup": 1,
+   "times": [
+    0.016726399771869183,
+    0.01807039976119995,
+    0.018712599761784077
+   ],
+   "serial_times": [
+    0.0015852004289627075,
+    0.0017379000782966614,
+    0.0017824992537498474
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "dynamic",
+   "chunk": 1,
+   "warmup": 1,
+   "times": [
+    0.02927039936184883,
+    0.01754430029541254,
+    0.017603999935090542
+   ],
+   "serial_times": [
+    0.0026199007406830788,
+    0.0017486996948719025,
+    0.0015439996495842934
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "dynamic",
+   "chunk": 8,
+   "warmup": 1,
+   "times": [
+    0.01657159999012947,
+    0.016891399398446083,
+    0.016623099334537983
+   ],
+   "serial_times": [
+    0.0015655001625418663,
+    0.0017899004742503166,
+    0.0015216004103422165
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "dynamic",
+   "chunk": 64,
+   "warmup": 1,
+   "times": [
+    0.019262700341641903,
+    0.017793199978768826,
+    0.01878730021417141
+   ],
+   "serial_times": [
+    0.0016300007700920105,
+    0.0015821000561118126,
+    0.0020193997770547867
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "guided",
+   "chunk": 0,
+   "warmup": 1,
+   "times": [
+    0.01637009996920824,
+    0.01673599984496832,
+    0.01649580057710409
+   ],
+   "serial_times": [
+    0.0015949998050928116,
+    0.0015827007591724396,
+    0.0016768993809819221
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "guided",
+   "chunk": 1,
+   "warmup": 1,
+   "times": [
+    0.018408499658107758,
+    0.01679100003093481,
+    0.01978240069001913
+   ],
+   "serial_times": [
+    0.0018481994047760963,
+    0.001595599576830864,
+    0.001679699867963791
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "guided",
+   "chunk": 8,
+   "warmup": 1,
+   "times": [
+    0.018070300109684467,
+    0.01856239978224039,
+    0.01864560041576624
+   ],
+   "serial_times": [
+    0.0022481996566057205,
+    0.0016805995255708694,
+    0.001813400536775589
+   ],
+   "correct": true,
+   "max_diff": 0
+  },
+  {
+   "algorithm": "Canny Edge Detection",
+   "algorithm_id": 6,
+   "params": {
+    "ksize": 5,
+    "sigma": 1.4,
+    "low_thresh": 40.0,
+    "high_thresh": 100.0
+   },
+   "image": "2000x2000",
+   "width": 2000,
+   "height": 2000,
+   "channels": 3,
+   "mode": "parallel",
+   "threads": 12,
+   "schedule": "guided",
+   "chunk": 64,
+   "warmup": 1,
+   "times": [
+    0.025752299465239048,
+    0.01774080004543066,
+    0.021571299992501736
+   ],
+   "serial_times": [
+    0.0016627004370093346,
+    0.0015698997303843498,
+    0.003933800384402275
+   ],
+   "correct": true,
+   "max_diff": 0
+  }
+ ],
+ "basis": "median"
+}
